@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+env/
+retail_da/
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+*.csv
+*.xlsx
+*.parquet
+
+# Models and outputs
+*.pkl
+*.joblib
+mlruns/
+outputs/
+
+# Power BI
+*.pbix
+
+# System
+.DS_Store
+Thumbs.db
