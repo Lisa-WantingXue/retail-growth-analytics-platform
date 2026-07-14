@@ -1,0 +1,1 @@
+-- DuckDB views will be defined here.
